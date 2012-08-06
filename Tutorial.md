@@ -71,3 +71,17 @@ That creates a div tag, and it contains the response text from the server. That 
 Spark.get(url, callbackFunction)
 ```
 Get requests are the most common type of requests in AJAX, so this simplifies the code a bit. Spark.ajax and Spark.get work the same way.
+
+##Part 4
+A quirk in the coding style of Spark.js also created a feature. 'Spark' is a bit long to always be typing. Instead you can easily bind 'Spark' to a variable. Like so:
+``` 
+Spark.create("button", {}, "Test") // Works
+$.create("button", {}, "Test") // Doesn't Work
+
+var $ = Spark
+
+Spark.create("button", {}, "Test") // Works
+$.create("button", {}, "Test") // Works
+``` 
+
+That binding can be done with any variable, so it works like jQuery.noConflict(). That way, Spark.js can be used with any framework out of the box (as long as it doesn't have a 'Spark' variable. If it does, then set a variable to 'Spark', set 'Spark' to undefined, and then load the other library with a 'Spark' variable.
