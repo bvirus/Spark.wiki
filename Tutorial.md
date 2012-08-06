@@ -1,10 +1,6 @@
-###To use this tutorial, it is suggested that you know JavaScript, how to write JSON, and HTML. This works in jsbin (see comments)
+###To use this tutorial, it is suggested that you know JavaScript, how to write JSON, and HTML. This works in jsbin if you use https://raw.github.com/PyScripter255/Spark/master/spark.js as the url for spark.js and don't include main.js, use the JavaScript tag. Don't use that url in production! Just testing.
 ##Part 1
 So, to start off, lets begin by creating an index.html file. You can use whatever code you want here, but the important part is that no content should be in the body. The page probably will meltdown horribly if you put anything there. A simple index.html file might look like this:
-### In JSBIN
-use https://raw.github.com/PyScripter255/Spark/master/spark.js 
-as the url and don't include main.js. Don't use that url in production! Just testing please. Thank you.
-
 ```
 <!doctype html>
 <html>
@@ -14,7 +10,7 @@ as the url and don't include main.js. Don't use that url in production! Just tes
 </body>
 </html>
 ```
-Really bare bones, just a template that contains our JavaScript files. Please note that the order is important. Spark.js must come before your main file (main.js). Now that you have your HTML, it is just going to stay that way. The rest will be JavaScript. Okay, so now edit the main.js file (the JavaScript tab in jsbin). Type this:
+Really bare bones, just a template that contains our JavaScript files. Please note that the order is important. Spark.js must come before your main file (main.js). Now that you have your HTML, it is just going to stay that way. The rest will be JavaScript. Okay, so now edit the main.js file by typing this:
 ``` 
 Spark.create('a', {'href':'http://www.google.com'}, 'Google')
 ```
