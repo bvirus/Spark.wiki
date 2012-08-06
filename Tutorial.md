@@ -36,7 +36,7 @@ By now, you probably get how to make HTML with Spark. We could even create a who
 ``` 
 Spark.create('input', {'type': 'text, 'name': 'msg'})
 Spark.create('button', {'type': 'submit'}, "Submit')
-``` 
+```
 Pretty cool right? That's an HTML form, in JavaScript! But wait, there isn't a form tag! Easily remedied:
 ``` 
 Spark.create('form', {'action': '/upload', 'method': 'POST'})
