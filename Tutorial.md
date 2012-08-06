@@ -5,7 +5,8 @@ So, to start off, lets begin by creating an index.html file. You can use whateve
 <!doctype html>
 <html>
 <body>
-<script src="/spark.js" type="text/javascript"></script> <!-- for jsbin use https://raw.github.com/PyScripter255/Spark/master/spark.js 
+<script src="/spark.js" type="text/javascript"></script> <!-- 
+for jsbin use https://raw.github.com/PyScripter255/Spark/master/spark.js 
 as the url and don't include main.js. Don't use https://raw.github.com/PyScripter255/Spark/master/spark.js
 in production! Just testing please  -->
 <script src="/main.js" type="text/javascript"></script>
