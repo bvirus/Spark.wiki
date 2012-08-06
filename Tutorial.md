@@ -1,7 +1,7 @@
 ###To use this tutorial, it is suggested that you know JavaScript, how to write JSON, and HTML. 
 NOTE: This works in jsbin if you use https://raw.github.com/PyScripter255/Spark/master/spark.js as the url for spark.js and don't include main.js, use the JavaScript tag. Don't use that url in production! Just testing.
 ##Part 1
-So, to start off, lets begin by creating an index.html file. You can use whatever code you want here, but the important part is that no content should be in the body. The page probably will meltdown horribly if you put anything there. A simple index.html file might look like this:
+So, to start off, lets create a index.html file. You can use whatever code you want here, but the important part is that no content should be in the body. The page probably will meltdown horribly if you put anything there. A simple index.html file might look like this:
 ```
 <!doctype html>
 <html>
