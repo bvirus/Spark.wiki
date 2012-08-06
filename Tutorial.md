@@ -84,4 +84,4 @@ Spark.create("button", {}, "Test") // Works
 $.create("button", {}, "Test") // Works
 ``` 
 
-That binding can be done with any variable, so it works like jQuery.noConflict(). That way, Spark.js can be used with any framework out of the box (as long as it doesn't have a 'Spark' variable. If it does, then set a variable to 'Spark', set 'Spark' to undefined, and then load the other library with a 'Spark' variable.
+That binding can be done with any variable, so it works like jQuery.noConflict(). That way, Spark.js can be used with any framework out of the box (as long as it doesn't have a 'Spark' variable. If it does, then set a variable to 'Spark', set 'Spark' to undefined, and then load the other library with a 'Spark' variable).
