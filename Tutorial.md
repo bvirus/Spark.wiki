@@ -1,7 +1,7 @@
 ###To use this tutorial, it is suggested that you know JavaScript, how to write JSON, and HTML. 
 NOTE: This works in jsbin if you use https://raw.github.com/PyScripter255/Spark/master/spark.js as the url for spark.js and don't include main.js, use the JavaScript tag. Don't use that url in production! Just testing.
 ##Part 1
-So, to start off, let's create a index.html file. You can use whatever code you want here, but the important part is that no content should be in the body. The page probably will melt down horribly if you put anything there. A simple index.html file might look like this:
+So, to start off, let's create a index.html file. You can use whatever code you want here, but remember that the script inserts HTML directly after itself. A simple index.html file might look like this:
 ```
 <!doctype html>
 <html>
@@ -70,7 +70,20 @@ That creates a div tag, and it contains the response text from the server. That 
 ``` 
 Spark.get(url, callbackFunction)
 ```
-Get requests are the most common type of requests in AJAX, so this simplifies the code a bit. Spark.ajax and Spark.get work the same way.
+Get requests are the most common type of requests in AJAX, so this simplifies the code a bit. Spark.ajax and Spark.get work the same way. If your a super AJAX master, you can use the Spark.superAjax function. It works the same as Spark.ajax, but instead of the response **text** you get the AJAX object passed to the callback. So, with superAjax, we would write the above request request like this:
+
+```
+Spark.superAjax("get", '/post', callbackFunction)
+```
+
+The callback function would look like this:
+
+```
+function callbackFunction(resObj){
+Spark.create('div',{},resObj.responseText)
+}
+```
+Spark.superAjax is unnecessary for most tasks, but is useful for advanced AJAX.
 
 ##Part 4
 A quirk in the coding style of Spark.js also created a feature. 'Spark' is a bit long to always be typing. Instead you can easily bind 'Spark' to a variable. Like so:
