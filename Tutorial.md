@@ -15,7 +15,7 @@ Really bare bones, just a template that contains our JavaScript files. Please no
 ``` 
 Spark.create('a', {'href':'http://www.google.com'}, 'Google')
 ```
-Now, view your file. You should see a link entitled "Google". Click on it. It will bring you to Google's homepage. Okay, so now to explain how that works. The first argument to the function Spark.create is a string that stands for the tag name. The second argument is a JSON object that lists the arguments. So, for  our anchor tag, the argument is the href argument, which tells the tag where to link to. Finally, the third argument is a string to go in between the opening and closing tag. The third argument is optional, but the second one is only option if you don't have a third argument. For example, you can do this:
+Now, view your index.html file. You should see a link entitled "Google". Click on it. It will bring you to Google's homepage. Okay, so now to explain how that works. The first argument to the function Spark.create is a string that stands for the tag name. The second argument is a JSON object that lists the arguments. So, for  our anchor tag, the argument is the href argument, which tells the tag where to link to. Finally, the third argument is a string to go in between the opening and closing tag. The third argument is optional, but the second one is only option if you don't have a third argument. For example, you can do this:
 ``` 
 Spark.create('a', {'href':'http://www.google.com'})
 ```
@@ -35,14 +35,16 @@ Spark.create('a', {}, 'Google')
 By now, you probably get how to make HTML with Spark. We could even create a whole web page like that. Like so:
 ``` 
 Spark.create('input', {'type': 'text, 'name': 'msg'})
-Spark.create('button', {'type': 'submit'}, "Submit')`
+Spark.create('button', {'type': 'submit'}, "Submit')
+``` 
 Pretty cool right? That's an HTML form, in JavaScript! But wait, there isn't a form tag! Easily remedied:
+``` 
 Spark.create('form', {'action': '/upload', 'method': 'POST'})
 Spark.create('input', {'type': 'text, 'name': 'msg'})
 Spark.create('button', {'type': 'submit'}, "Submit')
 ```
 Or is it? If you tried the above method, then the HTML you output would look somewhat like this:
-```
+``` 
 <form action="/upload" method="POST"></form> <input type="text" name="msg"><button type="submit">Submit</button>
 ```
 That won't work. So what do you do? Well, we have a way to work with that. The way to make forms is like this:
