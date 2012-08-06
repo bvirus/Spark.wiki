@@ -17,7 +17,7 @@ Spark.create('a', {'href':'http://www.google.com'}, 'Google')
 ```
 Now, view your file. You should see a link entitled "Google". Click on it. It will bring you to Google's homepage. Okay, so now to explain how that works. The first argument to the function Spark.create is a string that stands for the tag name. The second argument is a JSON object that lists the arguments. So, for  our anchor tag, the argument is the href argument, which tells the tag where to link to. Finally, the third argument is a string to go in between the opening and closing tag. The third argument is optional, but the second one is only option if you don't have a third argument. For example, you can do this:
 ``` 
-Spark.create('a', {'href':'http://www.google.com')
+Spark.create('a', {'href':'http://www.google.com'})
 ```
 or
 ``` 
