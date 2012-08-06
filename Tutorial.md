@@ -50,7 +50,7 @@ Or is it? If you tried the above method, then the HTML you output would look som
 That won't work. So what do you do? Well, we have a way to work with that. The way to make forms is like this:
 ```
 Spark.start('form',{'action': '/upload','method':'POST'})
-Spark.create('input', {'type': 'text, 'name': 'msg'})
+Spark.create('input', {'type': 'text', 'name': 'msg'})
 Spark.create('button', {'type': 'submit'}, "Submit')
 Spark.end('form')
 ```
