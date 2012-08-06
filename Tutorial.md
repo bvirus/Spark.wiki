@@ -58,7 +58,7 @@ So, you can start and end tags in addition to just creating them. This works wit
 ##Part 3
 So, we have see the major feature of Spark, which is creating HTML from JavaScript. The other thing that Spark includes is a wrapper for native AJAX calls. It looks like this:
 ```
-Spark.ajax(typeOfRequest,url,callbackFunction>)
+Spark.ajax(typeOfRequest, url, callbackFunction)
 ```
 The callback function is passed the response text from the server. So, the callback function might look like this:
 ```
