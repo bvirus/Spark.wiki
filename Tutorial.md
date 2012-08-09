@@ -66,11 +66,12 @@ function callbackFunction(responseText){
 Spark.create('div',{},responseText)
 }
 ```
-That creates a div tag, and it contains the response text from the server. That points out one of the interesting features of Spark, which is that it pretty much eliminates the need for templating systems, because elements can be created with variables for values. There is one more wrapper around AJAX that Spark includes. It's a built-in get request. What we wrote above could be written like this instead:
+That creates a div tag, and it contains the response text from the server. That points out one of the interesting features of Spark, which is that it pretty much eliminates the need for templating systems, because elements can be created with variables for values. There is another wrapper around AJAX that Spark includes. It's a built-in get request. What we wrote above could be written like this instead:
 ``` 
 Spark.get(url, callbackFunction)
 ```
-Get requests are the most common type of requests in AJAX, so this simplifies the code a bit. Spark.ajax and Spark.get work the same way. If your a super AJAX master, you can use the Spark.superAjax function. It works the same as Spark.ajax, but instead of the response **text** you get the AJAX object passed to the callback. So, with superAjax, we would write the above request request like this:
+Get requests are the most common type of requests in AJAX, so this simplifies the code a bit. Spark.ajax and Spark.get work the same way. 
+If your a super AJAX master, you can use the Spark.superAjax function. It works the same as Spark.ajax, but instead of the response **text** you get the AJAX object passed to the callback. So, with superAjax, we would write the above request request like this:
 
 ```
 Spark.superAjax("get", '/post', callbackFunction)
