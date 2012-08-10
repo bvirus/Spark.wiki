@@ -18,4 +18,12 @@ You can now access your widget like this:
 ```
 Spark.widget.myWidget()
 ```
-That creates an instance of your widget. 
+That creates an instance of your widget. NOTE: It is generally better form to write the function inline in Spark.pack. Like so:
+```
+Spark.pack('myWidget', function(){
+Spark.start('form')
+Spark.create('input', {'type: 'text'})
+Spark.create('button', {'onclick': 'submit'})
+Spark.end('form')
+})
+```
