@@ -1,4 +1,7 @@
 Welcome to the Spark.js wiki!
 
-You can view the Spark.js tutorial [here](https://github.com/PyScripter255/Spark/wiki/tutorial).
+Important Pages:
+* [Tutorial](https://github.com/PyScripter255/Spark/wiki/tutorial).
+* [Widget Tutorial](https://github.com/PyScripter255/Spark/wiki/Making-Widgets)
+
 Other than that, just browse all the [pages](https://github.com/PyScripter255/Spark/wiki/_pages).
