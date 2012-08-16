@@ -1,4 +1,4 @@
-###To use this tutorial, it is suggested that you know JavaScript, how to write JSON, and HTML. 
+###To use this tutorial, it is suggested that you know JavaScript, how to write JSON, and HTML. CSS is optional.
 NOTE: This works in jsbin if you use https://raw.github.com/PyScripter255/Spark/master/spark.js as the url for spark.js and don't include main.js, use the JavaScript tab. Don't use that url in production! Just testing.
 ##Part 1
 So, to start off, let's create a index.html file. You can use whatever code you want here, but remember that the script inserts HTML directly after itself. A simple index.html file might look like this:
@@ -100,5 +100,12 @@ $.create("button", {}, "Test") // Works
 
 That binding can be done with any variable, so it works like jQuery.noConflict(). That way, Spark.js can be used with any framework out of the box (as long as it doesn't have a 'Spark' variable. If it does, then set a variable to 'Spark', set 'Spark' to undefined, and then load the other library with a 'Spark' variable).
 
+##Part 5
+###This is were you might want to know CSS.
+You can create CSS styles with Spark.js, much like you can create HTML. You use the Spark.addStyle function. It works like this:
+```javascript
+Spark.addStyle(".myClass", {'color': 'blue', 'background-color': 'red'})
+```
+Just like you list HTML attributes in a JSON object with Spark.add, you list CSS properties in the JSON object with Spark.addClass.
 ##Learn More
 Read out tutorial on widgets [here](https://github.com/PyScripter255/Spark/wiki/Making-Widgets).
