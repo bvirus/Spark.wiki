@@ -107,5 +107,6 @@ You can create CSS styles with Spark.js, much like you can create HTML. You use 
 Spark.addStyle(".myClass", {'color': 'blue', 'background-color': 'red'})
 ```
 Just like you list HTML attributes in a JSON object with Spark.add, you list CSS properties in the JSON object with Spark.addClass.
+
 ##Learn More
 Read out tutorial on widgets [here](https://github.com/PyScripter255/Spark/wiki/Making-Widgets).
