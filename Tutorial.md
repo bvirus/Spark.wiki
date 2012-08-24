@@ -56,7 +56,7 @@ Spark.end('form')
 ```
 So, you can start and end tags in addition to just creating them. This works with any tag technically, but is only meant for things like forms and divs.
 ##Part 3
-So, we have seen the major feature of Spark, which is creating HTML from JavaScript. The other thing that Spark includes is a wrapper for native AJAX calls. It looks like this:
+So, we have seen the major feature of Spark, which is creating HTML from JavaScript. Another thing that Spark includes is a wrapper for native AJAX calls. It looks like this:
 ```
 Spark.ajax(typeOfRequest, url, callbackFunction)
 ```
