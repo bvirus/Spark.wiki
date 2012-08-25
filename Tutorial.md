@@ -216,7 +216,7 @@ Just like you list HTML attributes in a JSON object with Spark.add, you list CSS
 
 
 
-Part 6:
+##Part 6:
 
 With Spark, you can create HTML elements. You can also access them, using Spark.sel() Spark.sel() works a lot like jQuery's selectors. You can get elements by style, id, or by a list by tag name. It works like this:
 
