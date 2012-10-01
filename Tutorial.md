@@ -154,7 +154,8 @@ Just like you list HTML attributes in a JSON object with Spark.add, you list CSS
 ##Part 6:
 
 With Spark, you can create HTML elements. You can also access them, using Spark.sel() Spark.sel() works a lot like an alias to ```document.getElementBy...``` selectors. You can get elements by style, id, or by a list by tag name. It works like this:
-```
+
+```javascript
 Spark.create("div", {'class': 'test1', 'id': 'test'}, "Test")
 a = Spark.sel('#test')
 b = Spark.sel('.test1')
@@ -163,5 +164,7 @@ c = Spark.sel('*div') // Works like document.getElementsByTagName
 c[0].className // test1
 b.id // test
 a.className // test1
+```
+
 ##Learn More
 Read out tutorial on widgets [here](https://github.com/PyScripter255/Spark/wiki/Making-Widgets).
