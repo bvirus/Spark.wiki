@@ -74,7 +74,7 @@ That won't work. So what do you do? Well, we have a way to work with that. The w
 ```javascript
 Spark.start('form',{'action': '/upload','method':'POST'})
 Spark.create('input', {'type': 'text', 'name': 'msg'})
-Spark.create('button', {'type': 'submit'}, "Submit')
+Spark.create('button', {'type': 'submit'}, "Submit")
 Spark.end('form')
 ```
 
