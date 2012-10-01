@@ -51,7 +51,7 @@ Spark.create('a', {}, 'Google')
 By now, you probably get how to make HTML with Spark. We could even create a whole web page like that. Like so:
 
 ``` 
-Spark.create('input', {'type': 'text, 'name': 'msg'})
+Spark.create('input', {'type': 'text', 'name': 'msg'})
 Spark.create('button', {'type': 'submit'}, "Submit')
 ```
 
@@ -71,7 +71,7 @@ Or is it? If you tried the above method, then the HTML you output would look som
 
 That won't work. So what do you do? Well, we have a way to work with that. The way to make forms is like this:
 
-```
+```javascript
 Spark.start('form',{'action': '/upload','method':'POST'})
 Spark.create('input', {'type': 'text', 'name': 'msg'})
 Spark.create('button', {'type': 'submit'}, "Submit')
@@ -153,7 +153,7 @@ Just like you list HTML attributes in a JSON object with Spark.add, you list CSS
 
 ##Part 6:
 
-With Spark, you can create HTML elements. You can also access them, using Spark.sel() Spark.sel() works a lot like jQuery's selectors. You can get elements by style, id, or by a list by tag name. It works like this:
+With Spark, you can create HTML elements. You can also access them, using Spark.sel() Spark.sel() works a lot like an alias to ```document.getElementBy...``` selectors. You can get elements by style, id, or by a list by tag name. It works like this:
 ```
 Spark.create("div", {'class': 'test1', 'id': 'test'}, "Test")
 a = Spark.sel('#test')
@@ -163,9 +163,5 @@ c = Spark.sel('*div') // Works like document.getElementsByTagName
 c[0].className // test1
 b.id // test
 a.className // test1
-```
-
-The only difference from jQuery is the '*' symbol's use. It returns a list of the tags of the name specified (like document.getElementsByTagName)
-
 ##Learn More
 Read out tutorial on widgets [here](https://github.com/PyScripter255/Spark/wiki/Making-Widgets).
