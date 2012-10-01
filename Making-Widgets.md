@@ -12,7 +12,7 @@ Spark.end('form')
 ```
 That is a basic function that creates a form. To make it a widget, do this:
 ```
-Spark.pack('myWidget', 'formWg')
+Spark.pack('myWidget', formWg)
 ```
 You can now access your widget like this:
 ```
