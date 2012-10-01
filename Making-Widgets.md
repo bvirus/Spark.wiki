@@ -5,7 +5,7 @@ Widgets are ways of saving bits of Spark.js code to use later. You create a widg
 ```
 function formWg(){
 Spark.start('form')
-Spark.create('input', {'type: 'text'})
+Spark.create('input', {'type': 'text'})
 Spark.create('button', {'onclick': 'submit'})
 Spark.end('form')
 }
@@ -22,7 +22,7 @@ That creates an instance of your widget. NOTE: It is generally better form to wr
 ```
 Spark.pack('myWidget', function(){
 Spark.start('form')
-Spark.create('input', {'type: 'text'})
+Spark.create('input', {'type': 'text'})
 Spark.create('button', {'onclick': 'submit'})
 Spark.end('form')
 })
