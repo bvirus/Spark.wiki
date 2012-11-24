@@ -16,13 +16,13 @@ So, to start off, let's create a index.html file. You can use whatever code you 
 </html>
 ```
 
-Really bare bones, just a template that contains our JavaScript files. Please note that the order is important. Spark.js must come before your main file (main.js). Now that you have your HTML, it is just going to stay that way. The rest will be JavaScript. Okay, so now edit the main.js file by typing this:
+Really bare bones, just a template that contains our JavaScript files. Please note that the order is important. Spark.js must come before your main file (main.js). Now edit the main.js file by typing this:
 
 ``` 
 Spark.create('a', {'href':'http://www.google.com'}, 'Google')
 ```
 
-Now, view your index.html file. You should see a link entitled "Google". Click on it. It will bring you to Google's homepage. Okay, so now to explain how that works. The first argument to the function Spark.create is a string that stands for the tag name. The second argument is a JSON object that lists the arguments. So, for  our anchor tag, the argument is the href argument, which tells the tag where to link to. Finally, the third argument is a string to go in between the opening and closing tag. The third argument is optional, but the second one is only option if you don't have a third argument. For example, you can do this:
+Now, view your index.html file. You should see a link entitled "Google". Click on it. It will bring you to Google's homepage. Okay, so now to explain how that works. The first argument to the function Spark.create is a string that stands for the tag name. The second argument is an object that lists the tag attributes. Finally, the third argument is a string to go in between the opening and closing tag. The third argument is optional, but the second one is only option if you don't have a third argument. For example, you can do this:
 
 ``` 
 Spark.create('a', {'href':'http://www.google.com'})
@@ -68,7 +68,6 @@ If you tried the above method, then the HTML you output would look somewhat like
 ```
 
 That won't work. So what do you do? Well, we have a way to work with that. The way to make forms is like this:
-
 ```javascript
 Spark.start('form',{'action': '/upload','method':'POST'})
 Spark.create('input', {'type': 'text', 'name': 'msg'})
