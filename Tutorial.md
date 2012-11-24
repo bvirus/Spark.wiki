@@ -54,16 +54,14 @@ By now, you probably get how to make HTML with Spark. We could even create a who
 Spark.create('input', {'type': 'text', 'name': 'msg'})
 Spark.create('button', {'type': 'submit'}, "Submit')
 ```
-
-Pretty cool right? That's an HTML form, in JavaScript! But wait, there isn't a form tag! Easily remedied:
-
+Hey wait, no form tag! Let's try this:
 ``` 
 Spark.create('form', {'action': '/upload', 'method': 'POST'})
 Spark.create('input', {'type': 'text, 'name': 'msg'})
 Spark.create('button', {'type': 'submit'}, "Submit')
 ```
 
-Or is it? If you tried the above method, then the HTML you output would look somewhat like this:
+If you tried the above method, then the HTML you output would look somewhat like this:
 
 ``` 
 <form action="/upload" method="POST"></form> <input type="text" name="msg"><button type="submit">Submit</button>
@@ -95,8 +93,7 @@ function callbackFunction(responseText){
 Spark.create('div',{},responseText)
 }
 ```
-
-That creates a div tag, and it contains the response text from the server. That points out one of the interesting features of Spark, which is that it pretty much eliminates the need for templating systems, because elements can be created with variables for values. There is another wrapper around AJAX that Spark includes. It's a built-in get request. What we wrote above could be written like this instead:
+There is another wrapper around AJAX that Spark includes. It's a built-in get request. What we wrote above could be written like this instead:
 
 ``` 
 Spark.get(url, callbackFunction)
@@ -104,7 +101,7 @@ Spark.get(url, callbackFunction)
 
 Get requests are the most common type of requests in AJAX, so this simplifies the code a bit. Spark.ajax and Spark.get work the same way. 
 
-If your a super AJAX master, you can use the Spark.superAjax function. It works the same as Spark.ajax, but instead of the response **text** you get the AJAX object passed to the callback. So, with superAjax, we would write the above request request like this:
+If you want more than the response text then you can use the Spark.superAjax function. It works the same as Spark.ajax, but instead of the response **text** you get the AJAX object passed to the callback. So, with superAjax, we would write the above request request like this:
 
 
 
@@ -121,7 +118,7 @@ Spark.create('div',{},resObj.responseText)
 }
 ```
 
-Spark.superAjax is unnecessary for most tasks, but is useful for advanced AJAX.
+Spark.superAjax is unnecessary for most simple tasks, but is useful for more advanced AJAX.
 
 
 
@@ -149,16 +146,15 @@ You can create CSS styles with Spark.js, much like you can create HTML. You use 
 Spark.addStyle(".myClass", {'color': 'blue', 'background-color': 'red'})
 ```
 
-Just like you list HTML attributes in a JSON object with Spark.add, you list CSS properties a the JSON object with Spark.addClass.
-
+Just like you list HTML attributes in a JSON object with Spark.add, you list CSS properties a the JSON object with Spark.addClass. This adds a style tag to the head.
 ##Part 6:
 
 With Spark, you can create HTML elements. You can also access them, using Spark.sel() Spark.sel() works a lot like an alias to ```document.getElementBy...``` selectors. You can get elements by style, id, or by a list by tag name. It works like this:
 
 ```javascript
 Spark.create("div", {'class': 'test1', 'id': 'test'}, "Test")
-a = Spark.sel('#test')
-b = Spark.sel('.test1')
+a = Spark.sel('#test') // by id
+b = Spark.sel('.test1') // by classname
 c = Spark.sel('*div') // Works like document.getElementsByTagName
 
 c[0].className // test1
